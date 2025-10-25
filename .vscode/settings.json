@@ -1,0 +1,21 @@
+{
+  // 🎯 إعدادات VS Code الأساسية
+  "editor.fontFamily": "Consolas",
+  "editor.fontSize": 18,
+  "editor.lineHeight": 24,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "editor.renderWhitespace": "none",
+  "editor.minimap.enabled": false,
+  "editor.fontWeight": "500",
+  // 🚫 يمنع تحويل الرموز زي != إلى ≠
+  "editor.unicodeHighlight.nonBasicASCII": true,
+
+  // ✨ تنسيق الكود تلقائيًا عند الحفظ (لو عندك Prettier)
+  "editor.formatOnSave": true,
+
+  // 🧠 يمنع الذكاء التنبؤي من استبدال الرموز
+  "editor.quickSuggestions": {
+    "strings": false
+  }
+}
